@@ -18,7 +18,7 @@ I develop and deploy **embodied AI systems** for robots operating alongside peop
 
 **I am seeking a Summer 2027 research internship in robot planning, robot learning, or human–robot interaction.**
 
-[CV]({{ site.baseurl }}/files/Pranav_Goyal_CV_Research_2027.pdf?v=20261116) · [Google Scholar](https://scholar.google.com/citations?user=4lQd0TsAAAAJ) · [GitHub](https://github.com/pranavgo) · [Email](mailto:prgoyal@umich.edu)
+[CV]({{ site.baseurl }}/files/Pranav_Goyal_CV_Research_2027.pdf?v=20261206) · [Google Scholar](https://scholar.google.com/citations?user=4lQd0TsAAAAJ) · [GitHub](https://github.com/pranavgo) · [Email](mailto:prgoyal@umich.edu)
 
 My current research focuses on learning from **multimodal cues** to understand human behavior and the surrounding environment. I study how this contextual understanding can guide robots toward more informed and adaptive decision-making around people.
 
@@ -42,6 +42,7 @@ See my [full publication list](/publications/) and [research experience](/experi
 
 ## News
 
+* **HRI 2027.** Our paper, [Alpaca: An Interactive Platform for Social Robot Navigation](/publication/2026-10-30-Alpaca-An-Interactive-Platform-for-Social-Robot-Navigation), has been accepted to the *ACM/IEEE International Conference on Human-Robot Interaction*.
 * **THRI 2026.** Our paper, [Intent Representation and Human Distraction Modulate the Effects of Legible Robot Motion in Hallway Navigation](/publication/2026-10-30-Rethinking-Legibility-in-Social-Robot-Hallway-Navigation), has been accepted to *ACM Transactions on Human-Robot Interaction*.
 * **ICRA 2026.** [Bi<sup>3</sup>, A Biplatform, Bicultural, Biperson Dataset for Social Robot Navigation](/publication/2026-05-01-Bi3-A-Biplatform-Bicultural-Biperson-Dataset).
 * **HRI 2026.** [How Human Motion Prediction Quality Shapes Social Robot Navigation Performance](/publication/2026-03-17-How-Human-Motion-Prediction-Quality-Shapes-Social-Robot-Navigation-Performance).
